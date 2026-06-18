@@ -1,0 +1,363 @@
+/* ================================================================
+   Grand Vista Hotel Management System — CSS Stylesheet
+   Week 9 Extra Feature: Screen design with different styles/layouts
+   ================================================================ */
+
+/* ── Root & Base ────────────────────────────────────────────────── */
+.root {
+    -fx-background-color: #080808;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ── Top Bar ────────────────────────────────────────────────────── */
+.top-bar {
+    -fx-background-color: #0a0a0a;
+    -fx-border-color: #1a1a2e;
+    -fx-border-width: 0 0 2 0;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.top-bar-title {
+    -fx-text-fill: #e2e2e2;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.top-bar-version {
+    -fx-text-fill: #888;
+    -fx-font-size: 11px;
+}
+
+/* ── Tab Pane ───────────────────────────────────────────────────── */
+.tab-pane {
+    -fx-background-color: #0d0d0d;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: #0a0a0a;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #0a0a0a;
+    -fx-text-base-color: #aaa;
+    -fx-padding: 8 18 8 18;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #0d0d0d;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #e94560;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #ccc;
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #0d0d0d;
+}
+
+/* ── Labels ─────────────────────────────────────────────────────── */
+Label {
+    -fx-text-fill: #d0d0d0;
+}
+
+.tab-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2e2e2;
+    -fx-padding: 0 0 8 0;
+}
+
+.section-header {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+    -fx-padding: 5 0 3 0;
+}
+
+.form-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2e2e2;
+    -fx-padding: 0 0 8 0;
+}
+
+/* ── Dashboard ──────────────────────────────────────────────────── */
+.dashboard-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2e2e2;
+}
+
+.dashboard-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #888;
+}
+
+/* ── Stat Cards (different colored styles – extra feature) ──────── */
+.stat-card {
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 8, 0, 0, 3);
+}
+
+.card-blue   { -fx-background-color: #0d2a52; }
+.card-green  { -fx-background-color: #0a3322; }
+.card-orange { -fx-background-color: #5c0a0a; }
+.card-purple { -fx-background-color: #2e0f52; }
+.card-teal   { -fx-background-color: #003a3b; }
+
+.card-value {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.card-key {
+    -fx-font-size: 11px;
+    -fx-text-fill: #cccccc;
+}
+
+/* ── Recent Bookings Row ─────────────────────────────────────────── */
+.recent-box {
+    -fx-background-color: #0a0a0a;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.table-header {
+    -fx-background-color: #0a0a0a;
+    -fx-background-radius: 10;
+}
+
+.table-header-cell {
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+}
+
+.table-row:hover {
+    -fx-background-color: #111827;
+    -fx-background-radius: 4;
+}
+
+/* ── Form Card ──────────────────────────────────────────────────── */
+.form-card {
+    -fx-background-color: #111111;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 10, 0, 0, 4);
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────── */
+.btn-primary {
+    -fx-background-color: #e94560;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 16 8 16;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #c73652;
+}
+
+.btn-secondary {
+    -fx-background-color: #0d1f3c;
+    -fx-text-fill: #e2e2e2;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 16 8 16;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #0d2a52;
+}
+
+.btn-danger {
+    -fx-background-color: #3d0f0f;
+    -fx-text-fill: #ffaaaa;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 16 8 16;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #6b1a1a;
+}
+
+/* ── TextField / ComboBox / DatePicker ──────────────────────────── */
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: #0a0a0a;
+    -fx-text-fill: #e2e2e2;
+    -fx-border-color: #1a2a40;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-prompt-text-fill: #555;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #e94560;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #0a0a0a;
+    -fx-text-fill: #e2e2e2;
+}
+
+/* ── TableView ─────────────────────────────────────────────────── */
+.data-table {
+    -fx-background-color: #111111;
+    -fx-border-color: #1a2a40;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header {
+    -fx-background-color: #0d1f3c;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #0d1f3c;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #e94560;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #d0d0d0;
+    -fx-border-color: transparent;
+}
+
+.table-row-cell {
+    -fx-background-color: #111111;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #161616;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #0d1f3c;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #1a2a40;
+}
+
+/* ── Bill Preview ────────────────────────────────────────────────── */
+.bill-preview {
+    -fx-background-color: #0a0a0a;
+    -fx-text-fill: #aaddff;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 12px;
+    -fx-padding: 10;
+    -fx-background-radius: 6;
+    -fx-border-color: #1a2a40;
+    -fx-border-radius: 6;
+}
+
+/* ── Invoice / Billing ──────────────────────────────────────────── */
+.bill-card {
+    -fx-background-color: #111111;
+    -fx-background-radius: 10;
+    -fx-padding: 20;
+}
+
+.invoice-hotel {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+}
+
+.invoice-address {
+    -fx-font-size: 12px;
+    -fx-text-fill: #aaa;
+}
+
+.invoice-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2e2e2;
+    -fx-underline: true;
+}
+
+.invoice-footer {
+    -fx-font-size: 12px;
+    -fx-text-fill: #888;
+    -fx-font-style: italic;
+    -fx-padding: 10 0 0 0;
+}
+
+.detail-key {
+    -fx-font-weight: bold;
+    -fx-text-fill: #aaa;
+    -fx-min-width: 140;
+}
+
+.detail-val {
+    -fx-text-fill: #e2e2e2;
+}
+
+.bill-label {
+    -fx-text-fill: #ccc;
+    -fx-min-width: 200;
+}
+
+.bill-amount {
+    -fx-text-fill: #e2e2e2;
+    -fx-min-width: 100;
+}
+
+.bill-total-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+    -fx-min-width: 200;
+}
+
+.bill-total-amount {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2ecc71;
+    -fx-min-width: 100;
+}
+
+/* ── Reports ─────────────────────────────────────────────────────── */
+.report-card {
+    -fx-background-color: #111111;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 6, 0, 0, 2);
+}
+
+.report-heading {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+}
+
+/* ── Separator ───────────────────────────────────────────────────── */
+.separator .line {
+    -fx-border-color: #1a2a40;
+}
+
+/* ── Scroll bar ──────────────────────────────────────────────────── */
+.scroll-bar {
+    -fx-background-color: #0a0a0a;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #1a2a40;
+    -fx-background-radius: 4;
+}
+
+.hint-label {
+    -fx-text-fill: #555;
+    -fx-font-style: italic;
+    -fx-font-size: 13px;
+}
